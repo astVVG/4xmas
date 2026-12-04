@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 949f6de1e3a626f4ca6fdcff925df1e9, type: 3}
+  m_Name: Catalogo
+  m_EditorClassIdentifier: Assembly-CSharp::Catalogo
+  regalos:
+  - {fileID: 6029893066987746571, guid: 2ab3734e13b92b547804c272e1447d3e, type: 3}
+  - {fileID: 2237132999700209153, guid: f8ccec07e0de6dd4c81693172dd7c93b, type: 3}
+  - {fileID: 6313886760518361637, guid: db4a509105ac7864783b9dfcb5057b3e, type: 3}
+  - {fileID: 8371552867552631368, guid: 58ecebf63e6de8f4fb190d1970096327, type: 3}
+  personajes:
+  - {fileID: 1556686108771621649, guid: dd7c10eb591a17047b33e67f7e55a84a, type: 3}
+  - {fileID: 4709571333131974253, guid: 36b12fe4c31187f46aba866fab55f489, type: 3}
+  - {fileID: 8786016755019051705, guid: b5242d14e14c11446af3ff9192af78bf, type: 3}
+  cajas:
+  - {fileID: 8339960519730354976, guid: 4257128ffb06b76429d101be299d96f5, type: 3}
+  - {fileID: 7819571111508479777, guid: c5710599d8b0ea34b87b302d03ad18a3, type: 3}
+  - {fileID: 294926365863590933, guid: 18088ff146e929c43aeabec35d94e16a, type: 3}
+  - {fileID: 2011892207179147942, guid: 4e2e27b36b0dead4c99c2ad09b6bbf2d, type: 3}
+  basura:
+  - {fileID: 7374553802467433563, guid: 7fc0c32a2c1921842aa733de68806a6e, type: 3}
+  - {fileID: 4146059358849511434, guid: e5d053661a9bf31409c4ac81ab548c83, type: 3}
+  - {fileID: 6699072954626724975, guid: 65152b93d56a4d54799960b4d3c925f6, type: 3}
+  casas:
+  - {fileID: 8352200023836097551, guid: 170495955e14d864ea49637cb6e73e22, type: 3}
+  - {fileID: 3167370105535784817, guid: 0120235cd2db5a94da3dbb026e78e589, type: 3}
+  - {fileID: 4729351635193934601, guid: 530735f13a1321d4bab917a38a29c152, type: 3}
+  trineo: {fileID: 1855755022218860746, guid: a51b9fb56253e0b45ab695b8cd5908db, type: 3}
+  reno: {fileID: 3140284025906515569, guid: 147d7cdcdf4950046bbeb5c1e7490bbb, type: 3}
+  pino: {fileID: 6914729266734426628, guid: b2235c5a475f13e41a917565be342c8b, type: 3}
+  boteBasura: {fileID: 4830827074252755775, guid: 2980c8f206bc668409e4531ad4569c35, type: 3}
+  tunel: {fileID: 3870253217911365379, guid: 54ed2dee325454e479e69585c66e7a65, type: 3}
+  hielo: {fileID: 2921542149622054369, guid: 74945a5490270b340acdd99059f74cd0, type: 3}
